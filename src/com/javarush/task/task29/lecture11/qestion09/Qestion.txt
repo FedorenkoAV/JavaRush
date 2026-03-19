@@ -1,0 +1,7 @@
+Как средствами в Intellij IDEA реализовать (implements) недостающие методы класса?
+
+Code -> Implement methods
+или
+нажать Ctrl+I
+или
+ПКМ -> Generate в появившемся окошке выбрать Implement methods...

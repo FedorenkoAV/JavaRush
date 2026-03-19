@@ -1,0 +1,7 @@
+Документация по Jackson
+
+https://github.com/FasterXML/jackson-docs
+
+https://www.tutorialspoint.com/jackson_annotations/index.htm
+
+https://coderlessons.com/tutorials/java-tekhnologii/vyuchi-dzheksona/dzhekson-kratkoe-rukovodstvo

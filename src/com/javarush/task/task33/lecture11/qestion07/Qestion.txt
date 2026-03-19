@@ -1,0 +1,79 @@
+Аннотации в JAXB
+
+JAXB-аннотации	Описание
+
+@XmlElement(name)	Ставится около поля.
+Поле будет представлено в XML-элементом.
+Позволяет задать имя для тэга.
+Attributes:The properties of this annotation are as follows
+
+　　　　（1）defaultValue: You can specify the default text value of this element
+
+　　　　（2）namespace: You can specify the namespace belonging to this element
+
+　　　　（3）name: Like the name property of the @xmlrootelEment annotation
+
+　　　　（4）required: Can specify whether the element must appear, default is false
+
+　　　　（5）nillable: Can you specify whether the text value of the element can be empty, default is false
+Ставится перед полем. Позволяет задать имя xml-элемента, значение по умолчанию и т.д.
+
+@XmlElements — создание контейнеров для нескольких @XmlElement
+
+@XmlAttribute(name)	Ставится около поля.
+Поле будет представлено в XML-атрибутом!
+Позволяет задать имя для атрибута.
+This annotation has three properties of Name, Required, Namespace
+Помечается то, что будет использовано в качестве атрибута
+Ставится перед полем. Поле будет представлено как XML-атрибут.
+
+@XmlElementWrapper(nillable = true)	Ставится около поля.
+Позволяет задать «обрамляющий тег» для группы элементов.
+Обертка вокруг коллекций для читабельности сгенерированного XML Объекты другого класса помечаются аннотацией @XmlSeeAlso
+Ставится перед полем, либо геттером. Позволяет создать обрамляющий тэг для группы элементов.
+
+@XmlType	Ставится около класса.
+Позволяет задать метод для создания объекта, если конструктор по умолчанию private.
+Ставится перед классом. Добавляет в XML-схему дополнительную информацию.
+Можно указать некоторые атрибуты, например порядок элементов имя и тд.
+
+
+@XmlJavaTypeAdapter	Ставится около поля.
+Позволяет задать класс, который будет преобразовывать данные поля в строку.
+Ставится перед классом.
+В скобках указывается вспомогательный класс-адаптер, необходимый для маршилизации/демаршализации данного класса.
+
+@XmlRootElement - Аннотация на уровне класса отображает класс в глобальные элементы XML, которые являются корневыми
+элементами. Точно так же, как Beans в профиле Spring
+Определяет корневой элемент для содержимого XML.
+Ставится перед классом.
+Указывает на то, что этот объект может быть, элементом самого верхнего уровня, т.е. все остальные элементы лежат в нем.
+
+@xmlAccessorType Аннотация уровней пакетов и классов
+    XmlAccessType.PROPERTY
+    XmlAccessType.FIELD
+    XmlAccessType.PUBLIC_MEMBER(This value is default)
+    XmlAccessType.NONE
+
+@XmlAccessorOrder
+    XmlAccessOrder.ALPHABETICAL
+    XmlAccessOrder.UNDEFINED
+
+@XmlTransient Class, field, method level annotation:Jaxb can ignore the annotated class, field, and get / set
+corresponding fields when mapping the XML element
+ Помечается то, что не будет не записано в XML.
+
+@XmlAnyElement Если коллекция помечена аннотацией @XmlAnyElement, то в нее могут быть помещены любые подходящие объекты.
+JAXB Unmarshaller при этом обращает внимание на тэги.
+
+@XmlMixed Если ты десериализуешь смесь текста и тэгов, для этого надо использовать аннотацию
+
+@XmlEnum Для enum существует специальная аннотация @XmlEnum, которой надо помечать enum.
+В ней же можно указать – будут значения представлены в виде чисел или строк.
+Ставится перед enum. В скобках можно указать тип, в котором будут представлены значения enum.
+
+@XmlEnumValue аннотация @XmlEnumValue, которая позволяет задать специальное значение, которое будет соответствовать
+данному значению enum’а.
+Ставится перед значением enum. Позволяет задать специальное значение для данного значения enum.
+
+https://www.programmerall.com/article/81121918395/

@@ -1,0 +1,27 @@
+Как преобразовать число из 16-й системы в 10-ю?
+
+Integer.parseInt("-F", 16);                  // -15
+Integer.parseUnsignedInt("fffffff1", 16);    // -15
+Integer.valueOf("-F", 16);                   // -15
+
+Long.parseLong("-F", 16); // -2
+Long.parseUnsignedLong("fffffffffffffff1", 16);  // -15
+Long.valueOf("-F", 16);                             // -15
+
+new BigInteger("-F", 16).toString();    // -15
+
+Integer.decode("0xF"); // 15 символы подчеркивания между цифрами не принимаются
+Integer.decode("-0xF"); // -15 символы подчеркивания между цифрами не принимаются
+Integer.decode("-0XF"); // -15 символы подчеркивания между цифрами не принимаются
+Integer.decode("-#F"); // -15 символы подчеркивания между цифрами не принимаются
+
+Long.decode("-0xF"); // -15 символы подчеркивания между цифрами не принимаются
+Long.decode("-0XF"); // -15 символы подчеркивания между цифрами не принимаются
+Long.decode("-#F"); // -15 символы подчеркивания между цифрами не принимаются
+
+Java 17+: Использовать класс HexFormat из пакета java.util
+HexFormat.fromHexDigits("FF"); // 255
+HexFormat.fromHexDigits("FFFFFFFE"); // -2
+
+HexFormat.fromHexDigitsToLong("FF"); //255
+HexFormat.fromHexDigitsToLong("FFFFFFFFFFFFFFFE"); // -2

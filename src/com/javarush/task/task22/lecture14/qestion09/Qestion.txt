@@ -1,0 +1,9 @@
+Как скопировать файл?
+
+1. Apache Commons IO
+1.1. FileUtils.copyFile (источник файла, место назначения файла)
+1.2. FileUtils.copyFileToDirectory(srcFile, destDir);
+2. Files.copy
+3. FileInputStream и FileOuputStream
+4. FileChannel.transferTo()
+https://javarush.ru/groups/posts/3636-kofe-breyk-99-kak-kopirovatjh-faylih-iz-odnogo-kataloga-v-drugoy-na-java-stroki-v-java

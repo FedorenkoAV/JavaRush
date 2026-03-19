@@ -1,0 +1,5 @@
+Настройка JAXB?
+
+В Java8 JAXB – это часть JDK, поэтому скачивать его отдельно не требуется.
+
+Для более поздних версий Java https://javarush.com/groups/posts/4002-kak-dobavitjh-kollekci-jaxb-v-intellij-idea

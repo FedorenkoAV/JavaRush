@@ -1,0 +1,4 @@
+Как средствами Intellij IDEA обернуть часть кода в try-catch?
+
+1. Выделить оборачиваемый код
+2. Code->Surround With или Ctrl+Alt+T - в появившемся окошке выбрать try/catch

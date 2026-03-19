@@ -1,0 +1,3 @@
+Внутри класса Solution:
+1) реализуй private class TaskDataProvider используя Task и MockDB, цель которого - обновить поле tasks.
+2) реализуй private class NameDataProvider используя String и MockDB, цель которого - обновить поле names.

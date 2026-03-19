@@ -1,0 +1,3 @@
+Как заархивировать много файлов и директорий?
+1. Использовать ZipOutputStream в цикле для файлов и рекурсивно для директорий.
+2. Подключить Zip файл как Zip File System и скопировать туда файлы и директории https://docs.oracle.com/javase/8/docs/technotes/guides/io/fsp/zipfilesystemprovider.html

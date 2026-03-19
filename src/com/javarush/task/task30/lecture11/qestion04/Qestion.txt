@@ -1,0 +1,9 @@
+Как получить представление числа в 19-й системе?
+
+Integer.toString (-2, 19);           //-2
+Integer.toUnsignedString (-2, 19);   // 4f5aff64
+
+Long.toString (-2, 19);              //-2
+Long.toUnsignedString (-2, 19);      // 141c8786h1ccaagf
+
+new BigInteger("-2").toString(19);   //-2

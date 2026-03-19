@@ -1,0 +1,3 @@
+Each local variable (14.4) and every blank final field (4.12.4, 8.3.1.2) must have a definitely assigned value when any access of its value occurs.
+For every access of a local variable or blank final field x, x must be definitely assigned before the access,or a compile-time error occurs.
+Similarly, every blank final variable must be assigned at most once; it must be definitely unassigned when an assignment to it occurs.

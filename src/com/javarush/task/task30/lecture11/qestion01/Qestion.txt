@@ -1,0 +1,26 @@
+Как получить представление числа в 16-й системе?
+
+Integer.toHexString(1);             // 1
+Integer.toHexString(2);             // 2
+Integer.toHexString(-1);            // ffffffff
+Integer.toHexString(-2);            // fffffffe
+Integer.toString (-2, 16);          // -2
+Integer.toUnsignedString (-2, 16);  // fffffffe
+
+Long.toHexString(-2);               // fffffffffffffffe
+
+Double.toHexString(-2);             // -0x1.0p1
+
+Float.toHexString(-2);              // -0x1.0p1
+
+String.format("%08x", 123);         // 0000007b
+
+0 - результат будет дополнен нулями
+8 - "ширина" - минимальное число символов которое должно быть выведено
+x - Результат форматируется как шестнадцатеричное целое
+
+Java 17+: Использовать класс HexFormat из пакета java.util
+String hex = "0x" + HexFormat.of().toHexDigits(1); //0x00000001
+
+new BigInteger("-2").toString(16);  //-2
+new BigInteger("1043738").toString(16); //"fed1a"

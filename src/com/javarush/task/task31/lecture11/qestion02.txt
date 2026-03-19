@@ -1,0 +1,8 @@
+Как получить список всех файлов в директории и ее поддиректориях?
+https://stackoverflow.com/questions/3154488/how-do-i-iterate-through-the-files-in-a-directory-and-its-sub-directories-in-ja
+
+1. Использовать метод listFiles() класса File с использованием рекурсии для вложенных каталогов.
+2. Для Java8+ использовать метод walk() класса Files
+3. Для Java7+ использовать метод walkFileTree класса Files
+4. Использовать метод newDirectoryStream() класса Files с использованием рекурсии для вложенных каталогов.
+5. Использовать метод list() класса Files с использованием рекурсии для вложенных каталогов.

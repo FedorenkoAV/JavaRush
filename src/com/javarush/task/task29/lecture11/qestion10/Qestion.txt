@@ -1,0 +1,5 @@
+Как средствами Intellij IDEA переопределить методы класса-родителя?
+
+Ctrl+O
+или
+Code -> Override methods...

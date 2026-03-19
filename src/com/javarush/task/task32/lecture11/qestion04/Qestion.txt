@@ -1,0 +1,7 @@
+Как преобразовать Writer в строку
+
+Использовать метод toString класса StringWriter:
+
+StringWriter writer = new StringWriter();
+writer.write("Hello, world!");
+String str = writer.toString();

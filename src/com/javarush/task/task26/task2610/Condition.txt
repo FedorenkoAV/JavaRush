@@ -1,0 +1,2 @@
+Разберись с BlockingQueue.
+По образу и подобию класса Producer создай класс Consumer, который будет выводить данные из BlockingQueue в консоль.

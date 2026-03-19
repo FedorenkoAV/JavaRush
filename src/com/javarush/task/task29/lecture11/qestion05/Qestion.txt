@@ -1,0 +1,9 @@
+Как средствами Intellij IDEA переименовать класс?
+
+Shift-F6
+или
+ПКМ по классу -> Refacror -> Rename...
+или
+поставить курсор на класс -> Refactor -> Rename...
+или
+ctrl + alt + shift + t -> rename

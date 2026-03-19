@@ -1,0 +1,7 @@
+Как задать кодировку файла?
+1. Используя классы FileOutputStream и OutputStreamWriter, мы можем сгенерировать файл с указанной кодировкой.
+2. Files.readString и Files.writeString позволяют задать кодировку
+3. Files.newBufferedWriter и Files.newBufferedReader позволяют задать кодировку
+4. Files.write позволяют задать кодировку
+5. Files.lines позволяют задать кодировку
+6. Files.readAllLines позволяет задать кодировку

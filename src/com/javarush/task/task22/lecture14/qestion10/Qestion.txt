@@ -1,0 +1,6 @@
+Как скопировать директорию?
+
+1. Files.walk, Files.copy(source, destination)
+2. FileInputStream(sourceFile), FileOutputStream(destinationFile)
+3. Apache Commons IO
+FileUtils.copyDirectory(sourceDirectory, destinationDirectory);

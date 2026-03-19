@@ -1,0 +1,5 @@
+Класс Solution будет использоваться трэдами.
+Реализуй логику всех методов, используй класс ThreadLocalRandom.
+getRandomIntegerBetweenNumbers должен возвращать случайный int между from и to.
+getRandomDouble должен возвращать случайный double.
+getRandomLongBetween0AndN должен возвращать случайный long между 0 и n.

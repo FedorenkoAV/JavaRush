@@ -1,0 +1,5 @@
+Документация по JAXB
+
+https://www.oracle.com/java/technologies/jaxb.html
+
+https://coderlessons.com/articles/java/uchebnoe-posobie-po-jaxb-dlia-java-xml-binding-ultimate-guide-pdf-download

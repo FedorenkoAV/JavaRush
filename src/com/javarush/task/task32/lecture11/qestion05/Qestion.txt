@@ -1,0 +1,15 @@
+Как создать прокси-объект
+
+//Создаем прокси нашего объекта vasia
+       Person proxyVasia = (Person) Proxy.newProxyInstance(vasiaClassLoader, interfaces, new PersonInvocationHandler(vasia));
+где:
+vasiaClassLoader - загрузчик класса объекта vasia
+//Получаем загрузчик класса у оригинального объекта
+ClassLoader vasiaClassLoader = vasia.getClass().getClassLoader();
+
+interfaces - все интерфейсы, которые реализует оригинальный объект
+Class[] interfaces = vasia.getClass().getInterfaces();
+
+PersonInvocationHandler - специальный класс, который позволяет перехватить любые вызовы методов к нашему объекту и
+добавить нужное нам дополнительное поведение. Реализует интерфейс InvocationHandler. Нужно реализовать всего один метод
+интерфейса — invoke()

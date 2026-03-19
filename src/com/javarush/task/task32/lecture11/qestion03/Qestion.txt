@@ -1,0 +1,6 @@
+Как преобразовать строку в Reader?
+
+Использовать конструктор класса java.io.StringReader: return new StringReader(string);
+
+String str = "Hello, world!";
+Reader reader = new StringReader(str);

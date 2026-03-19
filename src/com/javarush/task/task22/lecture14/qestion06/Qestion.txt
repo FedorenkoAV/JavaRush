@@ -1,0 +1,4 @@
+Как узнать имя текущей кодировки?
+
+Charset currentCharset = Charset.defaultCharset();
+https://javarush.ru/quests/lectures/questmultithreading.level02.lecture10

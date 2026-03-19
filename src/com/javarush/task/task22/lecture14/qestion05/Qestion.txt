@@ -1,0 +1,3 @@
+Как развернуть строку задом наперед?
+
+https://javarush.ru/groups/posts/2779-reverse-string-v-java-uchimsja-reversirovatjh-stroki-raznihmi-sposobami

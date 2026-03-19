@@ -1,0 +1,5 @@
+Как средствами Intellij IDEA сделать замену(replace) одного кода на другой?
+
+Ctrl+R - включить Replase Bar
+или
+Edit -> Find -> Replace...

@@ -1,0 +1,4 @@
+Как отсортировать список строк в алфавитном порядке?
+
+stringList.sort(Comparator.naturalOrder());
+Collections.sort(stringList);

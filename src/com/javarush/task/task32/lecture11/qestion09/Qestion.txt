@@ -1,0 +1,10 @@
+Как разрешитьRMI-доступ из других компьютеров сети?
+
+registry.rebind("rmi://localServer", localEngine);//регистрируем объект в реестре для локальной сети
+
+System.setProperty("java.rmi.server.hostname", "внешний IP-адрес"); //Устанавливаем внешний IP-адрес в java.rmi.server.hostname
+Registry registry = LocateRegistry.createRegistry(remotePort1);  //создаем реестр для внешней сети на одном из открытых портов
+ServerImpl engine = new ServerImpl(remotePort2); //создаем объект для внешней сети на втором открытом порту
+registry.rebind("rmi://remoteServer", engine); //регистрируем объект в реестре
+
+Registry registry = LocateRegistry.getRegistry("192.168.1.1", 2099);

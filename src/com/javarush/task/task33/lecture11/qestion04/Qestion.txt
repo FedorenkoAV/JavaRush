@@ -1,0 +1,13 @@
+Java jackson. Как настроить сериализацию в JSON?
+
+1. создаем объект и заполняем его данными
+     Cat cat = new Cat();
+     cat.name = "Murka";
+     cat.age = 5;
+     cat.weight = 4;
+2. создаем объект Writer, куда будем писать строку — JSON представление объекта
+    StringWriter writer = new StringWriter();
+3. создаем объект ObjectMapper, который и выполняет всю сериализацию
+    ObjectMapper mapper = new ObjectMapper();
+4. пишем JSON-представление объекта cat в writer
+    mapper.writeValue(writer, cat);

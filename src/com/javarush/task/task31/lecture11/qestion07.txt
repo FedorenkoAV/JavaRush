@@ -1,0 +1,3 @@
+Как разархивировать файл?
+1. Использовать ZipInputStream.
+2. Подключить Zip файл как Zip File System и скопировать от туда все содержимое https://docs.oracle.com/javase/8/docs/technotes/guides/io/fsp/zipfilesystemprovider.html

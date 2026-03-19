@@ -1,0 +1,5 @@
+Для каких типов и/или значений работает кэширование?
+
+У Integer, Long, Short, Byte есть кэш от -128 до 127
+У Boolean кэш Boolean.TRUE и Boolean.FALSE
+У Character кэш от 0 до 127

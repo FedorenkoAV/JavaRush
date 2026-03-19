@@ -1,0 +1,5 @@
+Как средствами Intellij IDEA быстро создать конструктор?
+
+Code->Generate или Alt+Insert в появившемся окошке выбрать Constructor
+или
+ПКМ -> Generate в появившемся окошке выбрать Constructor

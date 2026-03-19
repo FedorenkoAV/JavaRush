@@ -1,0 +1,7 @@
+Как переопределить InvokeHandler
+
+Необходимо реализовать метод invoke(Object proxy, Method method, Object[] args)
+где:
+Object proxy - экземпляр прокси, на котором был вызван метод
+Method method - метод вместо которого вызывается прокси метод
+Object[] args - аргументы оригинального метода

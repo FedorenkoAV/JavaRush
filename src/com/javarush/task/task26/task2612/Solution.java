@@ -1,0 +1,67 @@
+package com.javarush.task.task26.task2612;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.concurrent.locks.Lock;
+import java.util.concurrent.locks.ReentrantLock;
+
+/*
+Весь мир играет комедию
+*/
+
+public class Solution {
+    List<String> stringList = new ArrayList<>();
+
+    private Lock lock = new ReentrantLock();
+
+    public void someMethod() {
+        Collections.sort(stringList);
+        // Implement the logic here. Use the lock field
+        if (lock.tryLock()) {
+            try {
+                actionIfLockIsFree();
+            } finally {
+                lock.unlock();
+            }
+        } else {
+            actionIfLockIsBusy();
+        }
+    }
+
+    public void actionIfLockIsFree() {
+    }
+
+    public void actionIfLockIsBusy() {
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

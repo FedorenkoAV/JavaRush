@@ -1,0 +1,4 @@
+Как преобразовать строку в кодировку Windows-1251?
+
+String s = "ФЕДЯ";
+byte[] bytes = s.getBytes("Windows-1251");

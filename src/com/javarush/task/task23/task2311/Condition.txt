@@ -1,0 +1,6 @@
+Сделать так, чтобы в методе someActions вызывались только методы класса Solution.
+
+Ожидаемый вывод в методе main:
+Amigo: Mmmmm, beef
+Amigo: knock knock
+Amigo: Zzzzzzz...1 s

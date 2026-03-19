@@ -1,0 +1,14 @@
+Как средствами Intellij IDEA переименовать(rename) переменную?
+
+Shift-F6
+или
+ПКМ по переменной -> Refacror -> Rename...
+или
+поставить курсор на переменную -> Refatror -> Rename...
+или
+ctrl + alt + shift + t -> rename
+
+Ctrl + Alt + V - extract variable (вынести переменную)
+Alt + Enter - Show intention actions and quick-fixes
+Ctrl + Alt + Shift + T - Refactor this
+Ctrl + Alt + N - Inline

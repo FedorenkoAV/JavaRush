@@ -1,0 +1,25 @@
+6	Зачем нужен класс ThreadPoolExecutor?
+
+Чтобы создавать ThreadPoolы и раздавать задачи нитям из ThreadPool-а
+
+int corePoolSize - количество нитей, которое будет использоваться постоянно.
+Если нитей меньше чем corePoolSize, то вместе с новой задачей создается новая нить.
+Если количество нитей равно corePoolSize, то задача помещается в очередь.
+Если очередь заданий заполнена, то создается новая нить.
+
+int maximumPoolSize - максимальное количество нитей, которое может быть создано, если очередь заданий полна.
+
+long keepAliveTime - Если в пуле больше потоков, чем corePoolSize, лишние потоки будут прекращены,
+если они простаивают дольше, чем keepAliveTime.
+
+TimeUnit unit - еденицы измерения времени.
+
+BlockingQueue<Runnable> workQueue - любая BlockingQueue может быть использована для передачи и хранения задач.
+
+ThreadFactory threadFactory - можно указать свою ThreadFactory.
+
+RejectedExecutionHandler handler - новые задачи, переданные в методе execute(Runnable), будут отклонены,
+когда Executor был закрыт, а также когда Executor использует максимальное количество нитей и рабочая очередь заполнена.
+В этих случаях метод execute вызывает метод RejectedExecutionHandler.rejectedExecution(Runnable, ThreadPoolExecutor).
+Реализация обработчика RejectedExecutionHandler задается в конструкторе ThreadPoolExecutor-а или по умолчанию.
+В конструкторе ThreadPoolExecutor-а можно указать один из 4 обработчиков или свой.

@@ -1,0 +1,5 @@
+Как в Java проверить, есть файл или нет?
+
+File f = new File(filePathString);
+if(f.exists())
+{ /* do something */ }

@@ -1,0 +1,9 @@
+Зачем нужен класс ByteArrayStream?
+Нет такого класса.
+Есть классы ByteArrayInputStream и ByteArrayOutputStream
+
+Класс ByteArrayInputStream это простейшая реализация абстрактного класса InputStream.
+Позволяет читать байты из массива, как из потока.
+
+Класс ByteArrayOutputStream это простейшая реализация абстрактного класса OutputStream.
+Позволяет писать байты в массива, как в поток.

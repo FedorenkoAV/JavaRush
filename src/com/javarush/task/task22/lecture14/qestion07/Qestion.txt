@@ -1,0 +1,17 @@
+Как создать папку на диске?
+
+Files.createDirectories(Path dir, FileAttribute<?>... attrs)
+static Path createDirectories(Path dir, FileAttribute<?>... attrs)
+
+Files.createDirectory(Path dir, FileAttribute<?>... attrs)
+static Path createDirectory(Path dir, FileAttribute<?>... attrs)
+
+File
+boolean mkdir()
+boolean mkdirs()
+
+new File("/path/directory").mkdir(); - создаст один каталог
+new File("/path/directory").mkdirs(); - создаст иерархию структуры папок
+
+FileUtils.forceMkdir("/path/directory");
+https://commons.apache.org/proper/commons-io/apidocs/org/apache/commons/io/FileUtils.html#forceMkdir-java.io.File-

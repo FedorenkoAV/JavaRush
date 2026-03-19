@@ -1,0 +1,5 @@
+Как получить список всех файлов в директории с расширением zip?
+1. Использовать метод stream() класса ZipFile
+2. Использовать метод entries() класса ZipFile
+3. Использовать ZipInputStream
+4. Подключить Zip файл как Zip File System и вывести список методами из 2-го вопроса https://docs.oracle.com/javase/8/docs/technotes/guides/io/fsp/zipfilesystemprovider.html

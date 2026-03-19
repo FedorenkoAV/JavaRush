@@ -1,0 +1,3 @@
+В классе Solution создай public static класс IntegerHolder.
+IntegerHolder должен быть для типа int (имя переменной должно быть value), быть thread safe и изменяемым.
+В этом классе должны быть два public метода get и set.

@@ -1,0 +1,6 @@
+Как в java скачать файл из интернета?
+
+URL website = new URL("http://www.website.com/information.asp");
+ReadableByteChannel rbc = Channels.newChannel(website.openStream());
+FileOutputStream fos = new FileOutputStream("information.html");
+fos.getChannel().transferFrom(rbc, 0, Long.MAX_VALUE);

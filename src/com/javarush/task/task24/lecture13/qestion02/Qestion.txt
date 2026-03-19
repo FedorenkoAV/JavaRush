@@ -1,0 +1,5 @@
+Можно ли наследовать внутренние классы?
+
+Можно
+
+https://javarush.ru/groups/posts/2199-primerih-nasledovanija-vnutrennikh-klassov

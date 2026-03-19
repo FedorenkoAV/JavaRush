@@ -1,0 +1,9 @@
+Всегда ли создается новый объект при операции autoboxing?
+
+Нет. Новый объект не создается если такой объект уже есть в кэше.
+
+У Integer, Long, Short, Byte есть кэш от -128 до 127
+У Boolean кэш Boolean.TRUE и Boolean.FALSE
+У Character кэш от 0 до 127
+
+У Integer максимальное значение 127 может быть изменено с помощью VM аргумента -XX:AutoBoxCacheMax=size.

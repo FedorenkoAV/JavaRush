@@ -1,0 +1,5 @@
+Реализуй логику метода convertNumberToOtherNumberSystem, который должен переводить число number.getDigit(), из одной
+системы счисления (numberSystem) в другую (expectedNumberSystem).
+Брось NumberFormatException, если переданное число некорректно, например, число "120" с системой счисления 2.
+Валидация для - number.getDigit() - целое не отрицательное.
+Метод main не участвует в тестировании.

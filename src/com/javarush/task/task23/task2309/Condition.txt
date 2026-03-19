@@ -1,0 +1,16 @@
+1. В пакете vo создай public классы User, Location, Server, Subject, Subscription, которые наследуются от NamedItem
+2. В классе Solution для каждого класса создай свой метод, который возвращает список экземпляров класса.
+
+Например, для класса User это будет - public List<User> getUsers()
+Для класса Location это будет - public List<Location> getLocations()
+
+3. Внутри каждого такого метода создай анонимный класс от AbstractDbSelectExecutor и вызови его нужный метод.
+
+Подсказка:
+тело метода должно начинаться так: return new AbstractDbSelectExecutor
+
+4. Пример вывода для User и Location:
+Id=5, name='User-5', description=Received from executing 'SELECT * FROM USER'
+Id=1, name='Location-1', description=Received from executing 'SELECT * FROM LOCATION'
+
+5. Проанализируй пример вывода и сформируй правильный query для всех классов.

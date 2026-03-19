@@ -1,0 +1,11 @@
+Как преобразовать число из 2-й системы в 10-ю?
+
+Integer.parseInt("-10", 2);                                         // -2
+Integer.parseUnsignedInt("11111111111111111111111111111110", 2);    // -2
+Integer.valueOf("-10", 2);                                         // -2
+
+Long.parseLong("-10", 2);
+Long.parseUnsignedLong("1111111111111111111111111111111111111111111111111111111111111110", 2);  // -2
+Long.valueOf("-10", 2);
+
+new BigInteger("-10", 2).toString();    // -2

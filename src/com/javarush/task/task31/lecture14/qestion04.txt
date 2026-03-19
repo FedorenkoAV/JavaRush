@@ -1,0 +1,7 @@
+Какие классы для архивации вы знаете?
+
+ZipOutputStream
+GZIPOutputStream
+JarOutputStream
+
+Использовать класс java.nio.file.FileSystems для подключения zip файла, как файловой системы и копировать файлы туда.

@@ -1,0 +1,3 @@
+Как заархивировать файл?
+1. Использовать ZipOutputStream
+2. Подключить Zip файл как Zip File System и скопировать туда файл https://docs.oracle.com/javase/8/docs/technotes/guides/io/fsp/zipfilesystemprovider.html

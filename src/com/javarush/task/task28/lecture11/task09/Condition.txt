@@ -1,0 +1,23 @@
+Что такое dump?
+
+Дамп (от англ. dump) — выдача информации о состоянии системы или её части.
+
+Thread Dump:
+выяснить идентификатор процесса программы, т.е. Process ID (PID):
+$ jps
+11568 DeadlockProgram
+15584 Jps
+15636
+
+Чтобы получить дамп мы передадим в jstack в качестве параметра PID нашей программы и укажем флаг -l
+(создание длинного листинга):
+jstack -l 11568 > thread_dump.txt
+
+Список наиболее популярных TDA:
+
+fastThread
+Spotify TDA
+IBM Thread and Monitor Dump Analyze for Java
+irockel TDA
+
+https://habr.com/ru/company/otus/blog/427513/

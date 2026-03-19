@@ -1,0 +1,11 @@
+Как проверить – Есть ли определенная папка на диске?
+
+if (Files.exists(path)) {
+
+}
+
+File file = new File(location);
+if (file.exists()) {
+
+}
+https://javascopes.com/java-check-if-a-file-or-directory-exists-7b284440/

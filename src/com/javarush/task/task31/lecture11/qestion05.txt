@@ -1,0 +1,3 @@
+Как заархивировать много файлов?
+1. Использовать ZipOutputStream в цикле
+2. Подключить Zip файл как Zip File System и скопировать туда файлы https://docs.oracle.com/javase/8/docs/technotes/guides/io/fsp/zipfilesystemprovider.html

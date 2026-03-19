@@ -1,0 +1,9 @@
+Как средствами Intellij IDEA переименовать метод?
+
+Shift-F6
+или
+ПКМ по методу -> Refacror -> Rename...
+или
+поставить курсор на метод -> Refactor -> Rename...
+или
+ctrl + alt + shift + t -> rename
