@@ -7,5 +7,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="game-engine" level="project" />
+    <orderEntry type="library" name="jackson-annotations-2.21" level="project" />
   </component>
 </module>
